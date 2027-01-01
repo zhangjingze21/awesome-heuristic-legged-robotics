@@ -9,7 +9,9 @@ A curated list of papers, projects, and code for **heuristic learning and code-b
 
 Inspired by [Heuristic Learning](https://github.com/Trinkle23897/learning-beyond-gradients), we track how coding agents and program search can develop, refine, and generalize controllers for humanoids, quadrupeds, and other legged robots.
 
-🌟 Public controller code &nbsp; | &nbsp; 🤖 Real legged-robot experiments &nbsp; | &nbsp; 🔀 Uses a learned low-level policy
+🌟 **Code available** &nbsp; | &nbsp; 🤖 **Real-robot experiments** &nbsp; | &nbsp; ⚙️ **Non-neural controller** &nbsp; | &nbsp; 🔀 **Hybrid controller**
+
+⚙️ Explicit low-level control without a learned policy at runtime; 🔀 uses a learned low-level policy in the execution stack, including skill transitions. Unverified labels are left blank.
 
 Contributions are welcome! For quantitative results, observation interfaces, and important limitations, see [Evidence Notes](EVIDENCE.md).
 
@@ -38,8 +40,8 @@ Contributions are welcome! For quantitative results, observation interfaces, and
 
 ### Explicit Code Policies
 
-- [2026.12.13] **AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control** — Humanoid tracking and box carrying through agent-generated MPC-style policies. [[Paper]](https://arxiv.org/abs/2612.20951) [[Project]](https://agencodeweb.github.io/)
-- 🌟 [2026.12.04] **Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics** — A controlled comparison on simulated G1 bicycle riding. [[Paper]](https://arxiv.org/abs/2612.06920) [[Project]](https://by-crux.github.io/thinking-faster/) [[Code]](https://github.com/By-Crux/thinking-faster)
+- ⚙️ [2026.12.13] **AGenCode: Agents Synthesize Generalizable Low-Level Code Policies for Dexterous Manipulation and Humanoid Control** — Humanoid tracking and box carrying through agent-generated MPC-style policies. [[Paper]](https://arxiv.org/abs/2612.20951) [[Project]](https://agencodeweb.github.io/)
+- 🌟 ⚙️ [2026.12.04] **Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics** — A controlled comparison on simulated G1 bicycle riding. [[Paper]](https://arxiv.org/abs/2612.06920) [[Project]](https://by-crux.github.io/thinking-faster/) [[Code]](https://github.com/By-Crux/thinking-faster)
 
 ### Hybrid Agentic Control
 
@@ -55,25 +57,25 @@ Community experiments, technical blogs, and implementations. Results and depende
 
 ### Motion Tracking and Whole-Body Control
 
-- 🌟 **CBWBT** (AgiBot X2 Ultra / Booster T2) — Agent-designed whole-body tracking with reference preview and feedback. [[Blog]](https://fxxie2.github.io/cbwbt_blog/) [[Code]](https://github.com/fxxie2/cbwbt_blog)
-- 🌟 **HeuristicMimic** (Unitree G1) — iLQR-MPC motion tracking and contact-aware feedback. [[Code]](https://github.com/han-xudong/HeuristicMimic)
+- 🌟 ⚙️ **CBWBT** (AgiBot X2 Ultra / Booster T2) — Agent-designed whole-body tracking with reference preview and feedback. [[Blog]](https://fxxie2.github.io/cbwbt_blog/) [[Code]](https://github.com/fxxie2/cbwbt_blog)
+- 🌟 ⚙️ **HeuristicMimic** (Unitree G1) — iLQR-MPC motion tracking and contact-aware feedback. [[Code]](https://github.com/han-xudong/HeuristicMimic)
 - 🌟 🤖 🔀 **CodeTrack** (Unitree G1) — C++ feedback controller for a fixed-foot dance, with learned-policy transitions. [[Code]](https://github.com/Huy-Quang-Dao/codeTrack)
-- 🌟 🤖 **Heuristic Mimic** (Unitree R1) — C++ motion tracking with physical dance trials. [[Code]](https://github.com/JiahuiLei/Heuristic-Mimic)
+- 🌟 🤖 ⚙️ **Heuristic Mimic** (Unitree R1) — C++ motion tracking with physical dance trials. [[Code]](https://github.com/JiahuiLei/Heuristic-Mimic)
 
 ### Locomotion and Recovery
 
-- 🌟 **Zero-NN Humanoid** (Unitree G1) — Compact feedback gait, derivative-free search, and recovery controllers. [[Code]](https://github.com/ottoctrl/zero-nn-humanoid)
-- 🌟 **Robotics in 977 Bytes** (Multi-embodiment) — A tiny shared least-squares walking controller. [[Code]](https://github.com/Optimax14/robotics-in-977-bytes)
-- 🌟 **ELF3 Heuristic Learning** (ELF3) — Python gait generation and foot-placement corrections. [[Code]](https://github.com/MineSunshineone/elf3-heuristic-learning)
+- 🌟 ⚙️ **Zero-NN Humanoid** (Unitree G1) — Compact feedback gait, derivative-free search, and recovery controllers. [[Code]](https://github.com/ottoctrl/zero-nn-humanoid)
+- 🌟 ⚙️ **Robotics in 977 Bytes** (Multi-embodiment) — A tiny shared least-squares walking controller. [[Code]](https://github.com/Optimax14/robotics-in-977-bytes)
+- 🌟 ⚙️ **ELF3 Heuristic Learning** (ELF3) — Python gait generation and foot-placement corrections. [[Code]](https://github.com/MineSunshineone/elf3-heuristic-learning)
 
 ### Perceptive Locomotion and Navigation
 
-- 🌟 **Old Ideas, New Authors** (Unitree G1) — Agent-designed classical foothold planning over rough terrain. [[Project]](https://rpm-lab-umn.github.io/perceptive-locomotion/) [[Code]](https://github.com/sri299792458/perceptive-humanoid-locomotion)
-- 🌟 **G1 Code as Policy** (Unitree G1) — Programmatic navigation using simulated maps and depth/LiDAR. [[Code]](https://github.com/linjiw/g1-code-as-policy)
+- 🌟 ⚙️ **Old Ideas, New Authors** (Unitree G1) — Agent-designed classical foothold planning over rough terrain. [[Project]](https://rpm-lab-umn.github.io/perceptive-locomotion/) [[Code]](https://github.com/sri299792458/perceptive-humanoid-locomotion)
+- 🌟 ⚙️ **G1 Code as Policy** (Unitree G1) — Programmatic navigation using simulated maps and depth/LiDAR. [[Code]](https://github.com/linjiw/g1-code-as-policy)
 
 ### Loco-Manipulation and Other Skills
 
-- 🌟 **G1 Mountain Trail Ride** (Unitree G1) — A code controller for mounting, pedaling, steering, and dismounting a bicycle. [[Code]](https://github.com/requiemk0612/hlrobot)
+- 🌟 ⚙️ **G1 Mountain Trail Ride** (Unitree G1) — A code controller for mounting, pedaling, steering, and dismounting a bicycle. [[Code]](https://github.com/requiemk0612/hlrobot)
 
 ## Related Research and Resources
 
@@ -96,4 +98,4 @@ Complementary methods automate reward design or learning pipelines, rather than 
 
 Know an interesting paper, project, or reproduction? Open a [pull request](https://github.com/zhangjingze21/awesome-heuristic-legged-robotics/pulls) with its original link and a short description. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
-_Last updated: 2027-01-01._
+_Last updated: 2027-01-02._
