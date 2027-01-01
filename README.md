@@ -64,6 +64,7 @@ Community experiments, technical blogs, and implementations. Results and depende
 
 ### Locomotion and Recovery
 
+- 🌟 ⚙️ [2026.12.30] **G1 in 1,318 Bytes** (Zen Cao) — A compressed one-line Python controller for simulated walking, turning, fall recovery, and path resumption. [[X post + Code]](https://x.com/ZenCao2/status/2138370446269780158)
 - 🌟 ⚙️ **Zero-NN Humanoid** (Unitree G1) — Compact feedback gait, derivative-free search, and recovery controllers. [[Code]](https://github.com/ottoctrl/zero-nn-humanoid)
 - 🌟 ⚙️ **Robotics in 977 Bytes** (Multi-embodiment) — A tiny shared least-squares walking controller. [[Code]](https://github.com/Optimax14/robotics-in-977-bytes)
 - 🌟 ⚙️ **ELF3 Heuristic Learning** (ELF3) — Python gait generation and foot-placement corrections. [[Code]](https://github.com/MineSunshineone/elf3-heuristic-learning)
