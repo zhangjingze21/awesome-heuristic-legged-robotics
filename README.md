@@ -1,4 +1,4 @@
-# Awesome Heuristic Legged Robotics
+# ![Awesome Heuristic Legged Robotics](assets/banner.png)
 
 [![Awesome list](https://img.shields.io/badge/awesome-list-fc60a8?style=flat)](#contents)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat)](CONTRIBUTING.md)
