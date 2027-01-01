@@ -1,0 +1,19 @@
+# Contributing
+
+This list focuses on legged robot control improved through explicit code, rules, optimization, or feedback-driven program search, especially coding-agent-driven Heuristic Learning. Humanoids, quadrupeds, bipeds and other legged platforms are in scope.
+
+## Inclusion criteria
+
+- Link to an original project page, repository, paper, or traceable author report.
+- Explain the task, platform and controller type. Label any neural component in the execution stack (including pretrained low-level policies); put hybrid systems in a separate section if necessary.
+- Report what observations the controller consumes. Distinguish actual onboard measurements, estimated states, simulator ground truth, and privileged scene/map/reference data.
+- State evaluation conditions, tested generalization, and limitations. Separate development from frozen/held-out evaluation, simulation from physical experiments, and successful completion from precise tracking.
+- Where practical, include reproducible code, dependency instructions, fixed seeds and failure traces. Demo-only reports may be included clearly labeled, not as validated performance results.
+- Avoid claiming independent verification unless we actually reproduced the experiment. Do not copy source code, images, motion datasets, or videos into this repository; link to them and respect the original licenses.
+- Academic work and community experiments are both welcome. Negative results are valuable.
+
+## Submission format
+
+Open a pull request with a row in the relevant section. Include the primary source and a concise factual summary. If you are the author, disclose that. Do not submit unverifiable rankings, promotional claims, or duplicate entries.
+
+Maintain the list in English, keep links current, and label reported results rather than imply a shared benchmark when protocols differ.
