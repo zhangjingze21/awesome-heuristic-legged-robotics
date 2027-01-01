@@ -14,6 +14,6 @@ This list focuses on legged robot control improved through explicit code, rules,
 
 ## Submission format
 
-Open a pull request with a row in the relevant section. Include the primary source and a concise factual summary. If you are the author, disclose that. Do not submit unverifiable rankings, promotional claims, or duplicate entries.
+Open a pull request with one short bullet in the relevant section of README.md. Include the date when verified, the original paper/project link, public controller-code link if available, and applicable legend markers (🌟, 🤖, 🔀). Add quantitative results, observation interfaces and key limitations to EVIDENCE.md rather than crowding the main list. Cite the original source. If you are the author, disclose that. Do not submit unverifiable rankings, promotional claims, or duplicate entries.
 
 Maintain the list in English, keep links current, and label reported results rather than imply a shared benchmark when protocols differ.
