@@ -15,6 +15,7 @@ Companion to the [awesome list](README.md). Numbers are reported by the original
 
 | Project | Robot | Controller / observations | Reported evidence | Important limitation |
 | --- | --- | --- | --- | --- |
+| [G1 in 1,318 Bytes](https://x.com/ZenCao2/status/2138370446269780158) | Unitree G1 | Author-posted Python/NumPy controller, using MuJoCo sensor data; 1,318 bytes compressed (1,557 bytes unpacked) | Author reports walking, turning, recovering from falls and resuming the path at 500 Hz in MuJoCo | Social-post demonstration; no standardized held-out evaluation, complete runnable harness or hardware deployment established | 
 | [Zero-NN Humanoid](https://github.com/ottoctrl/zero-nn-humanoid) | Unitree G1 | Compact NumPy feedback laws, derivative-free parameter search and separate recovery logic | ~2 m/s flat-ground gait; 32/32 randomized parkour simulations for the fast controller | Simulation only; different controllers for different skill families |
 | [ELF3 Heuristic Learning](https://github.com/MineSunshineone/elf3-heuristic-learning) | ELF3 | Python gait, IMU/joint feedback and foot placement corrections | 27/48 independent flat-ground tests; 24/48 slope/disturbance tests | Current controller not demonstrated walking independently on hardware; early hardware footage included assistance |
 | [Robotics in 977 bytes](https://github.com/Optimax14/robotics-in-977-bytes) | G1, H1, Go2, and other platforms | Compact whole-body least-squares controller; shared code and nine searched constants | 919/1,040 simulation tests passed; 10/18 untuned robots walked | Perfect simulator state and model; forward walking only; weak G1 slab results |
@@ -40,4 +41,4 @@ Companion to the [awesome list](README.md). Numbers are reported by the original
 - **[WBC-Agent](https://arxiv.org/abs/2612.32725)** — high-level skill programs invoke a learned whole-body foundation policy; authors report about 200 skills after 1,300 agent-hours and real G1 demos. Distinguish program discovery from low-level policy learning.
 - **[HuGo](https://arxiv.org/abs/2609.30594)** — high-level closed-loop code is refined from simulation rollouts on top of frozen whole-body policies; reports hardware transfer and improvement from real rollouts. It is a hybrid architecture, not a replacement for learned low-level control.
 
-_Last reviewed: 2027-01-01._
+_Last reviewed: 2027-01-02._
