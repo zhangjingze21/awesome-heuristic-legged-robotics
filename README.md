@@ -47,6 +47,7 @@ Contributions are welcome! For quantitative results, observation interfaces, and
 
 These projects generate programs on top of learned controllers rather than replacing the low-level policy.
 
+- 🤖 🔀 [2026.12.31] **StickRUA: From Mind to Humanoid Motion with Stick Figures** — Agent-generated six-keypoint motion programs with an adaptive learned whole-body tracker. [[Paper]](https://arxiv.org/abs/2612.50021)
 - 🤖 🔀 [2026.12.21] **Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots** — Self-improving executable motion generation using HERO-S as the physical verifier. [[Paper]](https://arxiv.org/abs/2612.35514) [[Project]](https://simon-agentic-humanoid.github.io/)
 - 🤖 🔀 [2026.12.20] **WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control** — Skill programs, autonomous challenge generation, and a whole-body foundation policy. [[Paper]](https://arxiv.org/abs/2612.32725) [[Project]](https://wbc-agent.github.io/)
 - 🤖 🔀 [2026.09.24] **HuGo: LLMs as Whole-Body Policy Code Designers for Humanoid Loco-Manipulation** — High-level feedback code with a frozen whole-body policy. [[Paper]](https://arxiv.org/abs/2609.30594)
@@ -57,7 +58,7 @@ Community experiments, technical blogs, and implementations. Results and depende
 
 ### Motion Tracking and Whole-Body Control
 
-- 🌟 ⚙️ **CBWBT** (AgiBot X2 Ultra / Booster T2) — Agent-designed whole-body tracking with reference preview and feedback. [[Blog]](https://fxxie2.github.io/cbwbt_blog/) [[Code]](https://github.com/fxxie2/cbwbt_blog)
+- 🌟 ⚙️ **CBWBT** (14 humanoids, including AgiBot X2 Ultra / Booster T2) — Agent-designed whole-body tracking; a shared controller adapts across robot models without robot-specific tuning. [[Blog]](https://fxxie2.github.io/cbwbt_blog/) [[Code]](https://github.com/fxxie2/cbwbt_blog) [[Cross-embodiment]](https://github.com/fxxie2/cbwbt_blog/blob/main/code_cross/README.md)
 - 🌟 ⚙️ **HeuristicMimic** (Unitree G1) — iLQR-MPC motion tracking and contact-aware feedback. [[Code]](https://github.com/han-xudong/HeuristicMimic)
 - 🌟 🤖 🔀 **CodeTrack** (Unitree G1) — C++ feedback controller for a fixed-foot dance, with learned-policy transitions. [[Code]](https://github.com/Huy-Quang-Dao/codeTrack)
 - 🌟 🤖 ⚙️ **Heuristic Mimic** (Unitree R1) — C++ motion tracking with physical dance trials. [[Code]](https://github.com/JiahuiLei/Heuristic-Mimic)
@@ -86,6 +87,10 @@ Complementary methods automate reward design or learning pipelines, rather than 
 
 - [2024.06.04] **DrEureka: Language Model Guided Sim-to-Real Transfer** (RSS 2024) — Automated reward design and domain randomization for learned policies, including quadruped locomotion. [[Paper]](https://arxiv.org/abs/2406.01967)
 - [2023.10.19] **Eureka: Human-Level Reward Design via Coding Large Language Models** (ICLR 2024) — Evolutionary search over reward code, followed by RL. [[Paper]](https://arxiv.org/abs/2310.12931)
+
+### Agent-Assisted Motion Generation
+
+- [2026.12.30] **Applications and Extensions of Heuristic Learning** — Compact motion retargeting refined using feedback from frozen learned trackers (G1 and H2). [[Paper]](https://arxiv.org/abs/2612.48653) [[Retargeter code]](https://github.com/giogio444/heuristic-learning)
 
 ### Other Awesome Lists
 
